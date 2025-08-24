@@ -1,0 +1,11 @@
+# Node
+node_modules/
+npm-debug.log
+
+# WhatsApp session
+.wwebjs_auth/
+.wwebjs_cache/
+
+
+# Logs and history
+history.json
